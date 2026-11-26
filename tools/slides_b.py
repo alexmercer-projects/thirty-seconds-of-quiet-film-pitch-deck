@@ -22,11 +22,11 @@ SLIDES_B.append(("mood", "Visual tone", "s-mood", False, f'''
 <p class="kick">Look and feel</p>
 <h2 class="h">Golden hour, <em>always a little too late.</em></h2>
 <div class="mood">
-  <div class="tile big">{T_GOLD}<span class="cap">Exteriors · the last forty minutes of sun</span></div>
-  <div class="tile">{T_JAC}<span class="cap dk">Jacaranda season · purple on every sidewalk</span></div>
-  <div class="tile">{T_TAPE}<span class="cap">Tape and tungsten · Dot's world</span></div>
-  <div class="tile">{T_POOL}<span class="cap">Pool light · the only cool color</span></div>
-  <div class="tile">{T_NIGHT}<span class="cap">Night windows · two people, one lamp</span></div>
+  <div class="tile big">{T_GOLD}<span class="cap">Exteriors<span class="more"> · the last forty minutes of sun</span></span></div>
+  <div class="tile">{T_JAC}<span class="cap dk">Jacaranda season<span class="more"> · purple on every sidewalk</span></span></div>
+  <div class="tile">{T_TAPE}<span class="cap">Tape and tungsten<span class="more"> · Dot's world</span></span></div>
+  <div class="tile">{T_POOL}<span class="cap">Pool light<span class="more"> · the only cool color</span></span></div>
+  <div class="tile">{T_NIGHT}<span class="cap">Night windows<span class="more"> · two people, one lamp</span></span></div>
 </div>'''))
 
 SLIDES_B.append(("sound", "Sound as story", "s-sound", True, f'''

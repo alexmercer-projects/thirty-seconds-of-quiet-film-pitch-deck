@@ -396,3 +396,7 @@ body.presenting .present-hint{display:block;position:fixed;bottom:12px;left:50%;
 @media screen and (max-width:760px){
   .s-rule .in,.s-tone .in,.s-leads .in,.s-house .in,.s-note .in,.split{align-items:stretch}
 }
+@media screen and (max-width:760px){
+  .tile:not(.big) .cap .more{display:none}
+  .s-title svg.scene{right:-170px}
+}
